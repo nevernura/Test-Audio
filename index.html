@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How Audio Signals Work — interactive tutorial</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Hanken+Grotesk:wght@400;500;600;700;800&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <span class="brand"><span class="brandmark" aria-hidden="true"></span>How Audio Signals Work <em>interactive</em></span>
+    <div class="progress">
+      <div class="dots" id="dots" aria-label="Tutorial steps"></div>
+      <span class="counter" id="counter">01 / 09</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="theory" id="theory" aria-live="polite"></section>
+    <section class="stage">
+      <div class="stagecanvas" id="stagecanvas"></div>
+      <div class="controls" id="controls"></div>
+    </section>
+  </main>
+
+  <footer>
+    <button class="navbtn" id="back">← Back</button>
+    <span class="steptitle" id="steptitle"></span>
+    <button class="navbtn next" id="next">Next →</button>
+  </footer>
+
+<script src="js/helpers.js"></script>
+  <script src="js/steps/01-intro.js"></script>
+  <script src="js/steps/02-wave.js"></script>
+  <script src="js/steps/03-sampling.js"></script>
+  <script src="js/steps/04-quantization.js"></script>
+  <script src="js/steps/05-spectrum.js"></script>
+  <script src="js/steps/06-window.js"></script>
+  <script src="js/steps/07-spectrogram.js"></script>
+  <script src="js/steps/08-mel.js"></script>
+  <script src="js/steps/09-gallery.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
